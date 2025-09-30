@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>洹쇰Т?쇱닔 怨꾩궛湲?/title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <meta name="theme-color" content="#6200EE">
+    <meta name="description" content="?ㅻ뒛??湲곗??쇰줈 ?뱀젙?쇨퉴吏??洹쇰Т?쇱닔瑜?怨꾩궛?섎뒗 ??>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>?뱟 洹쇰Т?쇱닔 怨꾩궛湲?/h1>
+            <p>?ㅻ뒛??湲곗??쇰줈 ?뱀젙?쇨퉴吏??洹쇰Т?쇱닔瑜?怨꾩궛?대낫?몄슂</p>
+        </header>
+
+        <main>
+            <!-- 湲곗????좏깮 ?뱀뀡 -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>?뱟 湲곗???(?ㅻ뒛)</h2>
+                </div>
+                <div class="card-body">
+                    <button id="selectStartDate" class="date-button">
+                        <span class="icon">?뱟</span>
+                        <span class="text">湲곗????좏깮</span>
+                    </button>
+                    <div id="startDateDisplay" class="date-display"></div>
+                </div>
+            </div>
+
+            <!-- 紐⑺몴???좏깮 ?뱀뀡 -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>?렞 紐⑺몴??/h2>
+                </div>
+                <div class="card-body">
+                    <button id="selectEndDate" class="date-button">
+                        <span class="icon">?뱟</span>
+                        <span class="text">紐⑺몴???좏깮</span>
+                    </button>
+                    <div id="endDateDisplay" class="date-display"></div>
+                </div>
+            </div>
+
+            <!-- 怨꾩궛 踰꾪듉 -->
+            <button id="calculateButton" class="calculate-button">
+                <span class="icon">?㎜</span>
+                <span class="text">洹쇰Т?쇱닔 怨꾩궛</span>
+            </button>
+
+            <!-- 寃곌낵 ?쒖떆 -->
+            <div id="resultCard" class="result-card hidden">
+                <div class="result-header">
+                    <h3>?뱤 怨꾩궛 寃곌낵</h3>
+                </div>
+                <div class="result-body">
+                    <div id="resultText" class="result-text"></div>
+                    <div id="resultDetails" class="result-details"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>?뮕 ?좎슂?쇨낵 ?쇱슂?쇱? ?쒖쇅?섍퀬 怨꾩궛?⑸땲??/p>
+        </footer>
+    </div>
+
+    <!-- ?좎쭨 ?좏깮 紐⑤떖 -->
+    <div id="dateModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">?좎쭨 ?좏깮</h3>
+                <button id="closeModal" class="close-button">&times;</button>
+            </div>
+            <div class="modal-body">
+                <input type="date" id="dateInput" class="date-input">
+            </div>
+            <div class="modal-footer">
+                <button id="confirmDate" class="confirm-button">?뺤씤</button>
+                <button id="cancelDate" class="cancel-button">痍⑥냼</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
